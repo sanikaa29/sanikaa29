@@ -12,13 +12,13 @@
 
 I'm a Master's student in **Computer & Information Systems at Cornell University** (2026–2028), with a
 background in electronics and telecommunication and honors in AI & ML. I build intelligent systems
-that take research out of the notebook and into products people can use, across **machine learning,
-full-stack software and space technology**.
+that take research out of the notebook and into products people can use, across **machine learning
+and full-stack software**.
 
 - 🎓 **Cornell University**, MS in Computer & Information Systems · New York
-- 🧠 Interested in **AI for healthcare**, medical image segmentation and computational neuroscience
-- 🚀 Led a **70+ member student satellite team** to All India Rank 1 at the International CanSat Competition 2025
-- 💼 **Open to Summer 2027 internships** in AI, software engineering and sales engineering
+- 🧠 Interested in **machine learning, AI for healthcare**, medical image segmentation and computational neuroscience
+- 🚀 Led a **70+ member student satellite team** to **All India Rank 1** at the International CanSat Competition 2025, organized by the American Astronautical Society and NASA
+- 💼 **Open to Summer 2027 internships** in machine learning, AI and software engineering
 
 ## 📜 Research & Publications
 
