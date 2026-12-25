@@ -77,13 +77,6 @@ full-stack software and space technology**.
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanikaa29&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanikaa29&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
-</p>
-
 ## 📬 Let's Connect
 
 I'm always happy to talk about AI systems, healthcare ML, space tech or anything that needs to be
