@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1026,50:1e2a78,100:6c3fd1&height=170&section=header&text=Sanika%20Ajgaonkar&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=AI%20%C2%B7%20Software%20%C2%B7%20Space&descSize=18&descAlignY=68" alt="Sanika Ajgaonkar" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1026,50:1e2a78,100:6c3fd1&height=170&section=header&text=Sanika%20Ajgaonkar&fontSize=44&fontColor=ffffff&fontAlignY=55" alt="Sanika Ajgaonkar" width="100%">
 </p>
 
 <p align="center">
